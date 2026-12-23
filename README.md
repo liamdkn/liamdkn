@@ -1,9 +1,3 @@
-# Liam Durkan
-
-Software developer who loves automation and optimisation. Im studying Human 
-Centred AI Technologies at TU Dublin. I spent the past two years in construction/FIFO
-in Australia working around auonomonus trucks. 
-
 ## What I'm building
 
 - **FUSS** — a family care scheduling system, live since September 2026 and
@@ -40,6 +34,4 @@ in Australia working around auonomonus trucks.
   produced in batches for nurses during COVID-19; hands-on robotics with
   a Waveshare UGV rover.
 
-## Interests
 
-Smart buildings · IoT sensing · building operational data · human-centred AI
