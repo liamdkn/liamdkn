@@ -1,11 +1,8 @@
 # Liam Durkan
 
-Software developer moving into smart buildings and IoT. BSc (Hons) Software
-Development (2:1, SETU Carlow), now studying Human Centred AI Technologies
-at TU Dublin (expected May 2027, part-time — available to start full-time
-work now). Two years in construction/FIFO in Australia sit between the
-degree and now — I like systems that have to work in the physical world,
-not just on a screen.
+Software developer who loves automation and optimisation. Im studying Human 
+Centred AI Technologies at TU Dublin. I spent the past two years in construction/FIFO
+in Australia working around auonomonus trucks. 
 
 ## What I'm building
 
